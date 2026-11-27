@@ -1,6 +1,6 @@
 {
 	"name": "@pixlcore/xyops-importer",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "A simple command-line xyOps importer utility for bootstrapping a new install.",
 	"author": "Joseph Huckaby <jhuckaby@pixlcore.com>",
 	"license": "MIT",
@@ -26,5 +26,8 @@
 	"dependencies": {
 		"pixl-request": "^2.6.14",
 		"pixl-cli": "^1.1.7"
+	},
+	"publishConfig": {
+		"access": "public"
 	}
 }
